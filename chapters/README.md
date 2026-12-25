@@ -1,6 +1,6 @@
 # Listings by chapter
 
-Every listing from the January 2027 edition, exactly as printed, one file per listing. Files are named by section number; a section with more than one listing has `-1`, `-2` and so on. Each SQL file starts with two comment lines naming the section.
+Every listing from the January 2027 edition, as printed in copies built on or after 26 December 2026, one file per listing. Files are named by section number; a section with more than one listing has `-1`, `-2` and so on. Each SQL file starts with two comment lines naming the section.
 
 Corrections to printed listings are in [`../ERRATA.md`](../ERRATA.md). The runnable lab is in [`../retail-lab/`](../retail-lab/).
 
