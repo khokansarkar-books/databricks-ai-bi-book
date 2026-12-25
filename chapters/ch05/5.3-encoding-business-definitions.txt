@@ -1,0 +1,11 @@
+General instructions — replenishment agent
+1. Use the inventory_metrics and sales_metrics metric views for stockout rate,
+   net sales, and gross margin. Never recalculate these measures from raw tables.
+2. "Last week" means the most recent complete trading week (Monday to Sunday)
+   in dim_date, not the last seven days.
+3. "Stockouts" means stockout rate unless the user asks for a count of
+   stockout days. Always show both the rate and ranged days for context.
+4. When asked for "the most" or "the worst", rank by the measure and return
+   the top 10 unless the user gives a number.
+5. Always include region and store name, not only store_id.
+6. If a question needs data outside these sources, say so and do not guess.
