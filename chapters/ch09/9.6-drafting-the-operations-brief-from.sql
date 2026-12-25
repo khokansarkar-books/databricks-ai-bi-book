@@ -9,14 +9,14 @@ SELECT 'stockout_rate_chain' AS fact_id,
 FROM retail.gold.inventory_metrics
 WHERE snapshot_date BETWEEN :week_start AND :week_end
 UNION ALL
-SELECT 'top_theme', extract.theme,
-       'Most frequent accepted incident theme, last trading week'
-FROM retail.analytics.incident_extract_status
-WHERE status = 'accepted'
-  AND note_date BETWEEN :week_start AND :week_end
-GROUP BY extract.theme
-ORDER BY COUNT(*) DESC
-LIMIT 1;
+(SELECT 'top_theme', extract.theme,
+        'Most frequent accepted incident theme, last trading week'
+ FROM retail.analytics.incident_extract_status
+ WHERE status = 'accepted'
+   AND note_date BETWEEN :week_start AND :week_end
+ GROUP BY extract.theme
+ ORDER BY COUNT(*) DESC
+ LIMIT 1);
 
 -- 2. Draft the brief from those facts only
 SELECT ai_query(
