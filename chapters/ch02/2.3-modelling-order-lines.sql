@@ -12,6 +12,7 @@ CREATE TABLE IF NOT EXISTS retail.gold.order_lines (
   gross_amount    DECIMAL(12,2) NOT NULL,
   discount_amount DECIMAL(12,2) NOT NULL,
   net_amount      DECIMAL(12,2) NOT NULL,
+  loyalty_id      STRING        COMMENT 'Loyalty card number; masked in Chapter 10',
   CONSTRAINT order_lines_pk PRIMARY KEY (order_id, line_number),
   CONSTRAINT order_lines_store_fk FOREIGN KEY (store_id)
     REFERENCES retail.gold.dim_store,

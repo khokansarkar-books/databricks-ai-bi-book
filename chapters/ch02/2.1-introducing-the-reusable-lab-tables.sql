@@ -6,6 +6,7 @@ CREATE CATALOG IF NOT EXISTS retail;
 CREATE SCHEMA IF NOT EXISTS retail.bronze;
 CREATE SCHEMA IF NOT EXISTS retail.silver;
 CREATE SCHEMA IF NOT EXISTS retail.gold;
+CREATE SCHEMA IF NOT EXISTS retail.analytics;  -- experiments, models and AI extracts (Chapters 7-9)
 
 -- Make retail.gold the default for this session
 USE CATALOG retail;
