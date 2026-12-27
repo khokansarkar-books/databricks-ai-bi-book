@@ -64,6 +64,12 @@ To remove everything afterwards, run `DROP CATALOG retail CASCADE;`.
 
 **Tested so far:** the data generator and the plain-SQL listings were run on Apache Spark 3.5. The Databricks-only parts (metric views, dashboards, Genie, AI Functions, governance, system tables and MLflow) have not yet been run in a Databricks workspace. If something fails, please [open an issue](../../issues) with the file name and the error message.
 
+## Enjoying the book?
+
+If this book or its code helped you, please consider leaving a short, honest review on Amazon. Reviews help other engineers find the book and help keep the series up to date.
+
+**[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HR22G39N)** · ⭐ Star this repository on GitHub
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [Databricks for Data Engineers](https://www.amazon.com/dp/B0HRVF55LK)
