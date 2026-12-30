@@ -70,6 +70,10 @@ If this book or its code helped you, please consider leaving a short, honest rev
 
 **[Write a review on Amazon](https://www.amazon.com/review/create-review?asin=B0HR22G39N)** · ⭐ Star this repository on GitHub
 
+## On the website
+
+- [Posts from this book](https://khokansarkar-books.github.io/books/databricks-ai-bi/#posts): short, practical fixes for real problems
+
 ## Also in The Databricks Data and AI Engineering Series
 
 - [Databricks for Data Engineers](https://www.amazon.com/dp/B0HRVF55LK)
